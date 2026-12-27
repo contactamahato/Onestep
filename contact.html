@@ -1,0 +1,13 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>One Step Global Education</title>
+<meta name="claude:search" content="Website of One Step Global Education, a study-abroad consultancy in Kathmandu. Visitors browse destinations, services, test preparation and contact details. Navy and gold multipage design.">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body>
+<header><a href="index.html"><img src="images/img1.webp" alt="One Step Global Education"></a><nav><a href="index.html">Home</a><a href="destinations.html">Destinations</a><a href="services.html">Services</a><a href="test-prep.html">Test prep</a><a href="contact.html" aria-current="page">Contact</a></nav></header>
+<main><div class="w"><h1>Contact us</h1><div class="g"><div><p><b>Visit</b><br>Buddhanagar, New Baneshwor, Kathmandu</p><p><b>Call</b><br><a href="tel:+97715313871">+977-01-5313871</a><br><a href="tel:+9779709103871">+977-9709103871</a></p><p><b>Email</b><br><a href="mailto:info@onestepglobaledu.com">info@onestepglobaledu.com</a></p><p><b>Opening hours</b><br>Sunday to Friday, 10 am to 6 pm<br>Saturday closed</p><p><a class="btn" target="_blank" rel="noopener" href="https://share.google/BiUC6yNgFQlJ7l5Pm">Open in Google Maps</a></p><p><b>Website</b><br>www.onestepglobaledu.com</p></div>
+<form id="f"><label>Your name<input id="n" required></label><label>Phone<input id="ph" type="tel" required></label><label>Country of interest<select id="c"><option>United Kingdom</option><option>USA</option><option>Canada</option><option>Australia</option><option>Europe</option><option>Japan</option><option>Not sure yet</option></select></label><label>Message<textarea id="m" rows="3"></textarea></label><button class="btn">Write email</button><p>This opens your email app with the message ready to send.</p></form></div><div id="map"></div></div></main>
+<footer><b>One Step Global Education</b><br>Buddhanagar, New Baneshwor, Kathmandu</footer>
+<script>const $=i=>document.getElementById(i);
+const c=new URLSearchParams(location.search).get('c');if(c)$('c').value=c;
+if(!/claude/.test(location.hostname))$('map').innerHTML='<iframe title="Our location" loading="lazy" src="https://maps.google.com/maps?q=27.6891521,85.3307278&z=17&output=embed"></iframe>';
+$('f').onsubmit=e=>{e.preventDefault();location.href='mailto:info@onestepglobaledu.com?subject='+encodeURIComponent('Study enquiry: '+$('c').value)+'&body='+encodeURIComponent('Name: '+$('n').value+'\nPhone: '+$('ph').value+'\n\n'+$('m').value)};</script></body></html>
